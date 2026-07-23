@@ -1,0 +1,2 @@
+# Claude
+Tudo para Claude
